@@ -49,7 +49,6 @@ class MyCustomPlugin(Plugin):
 All functions must be included; otherwise, exceptions will be thrown. For `startup()` and `shutdown()`, using the pass keyword will be sufficient if no content is required. 
 
 # Core Functions (src)
-These can be imported by including `src.[header]` e.g. `src.config`
 Most core functions include docstrings to further assist plugin development. 
 
 ## Config (src.config)
