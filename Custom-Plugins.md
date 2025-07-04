@@ -161,7 +161,7 @@ Main does not include very many functions useful for plugins. Instead it include
 
 * `LOG_DIR`: The directory designated for general application logs.  `[Amalgam_Root]/user_data/logs`
 
-## Speech To Text / Text To Speech (src.speech_recognition.stt_tts)
+## STT & TTS (src.speech_recognition.stt_tts)
 Like `Config` this module contains static classes. The `Input` class provides static methods for getting Amalgam's input. The `Output` class provides static methods for generating an output. 
 
 ### Input
