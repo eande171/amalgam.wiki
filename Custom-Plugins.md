@@ -55,7 +55,7 @@ Most core functions include docstrings to further assist plugin development.
 ## Config (src.config)
 The `Config` class provides static methods for interacting with Amalgam's configuration data. You will most commonly import it like this: `from src.config import Config`. All methods are static, meaning you call them directly on the class (e.g., `Config.save_data()`).
 
-### Useful `Config` Methods for Plugins
+### Config
 * `Config.set_data(key: str, value: dict) -> None`
     * **Description:** Set a specific configuration value by key.
     * **Usage:** Use this to update a setting in Amalgam's configuration.
